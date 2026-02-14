@@ -1,0 +1,7 @@
+{
+  "name": "Valentine's Proposal",
+  "description": "An elegant, cinematic, and emotional 'Will You Be My Valentine?' experience featuring floating hearts, evasive buttons, and celebratory confetti.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
